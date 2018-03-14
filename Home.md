@@ -21,9 +21,6 @@ The more applications in an Enlighten profile the longer it takes to launch.  Wh
 * CAST AIP Release: 8.0.x or better
 
 # Installing ECT as a service
-
-
-
 1. Download the [ECT.zip](https://github.com/CAST-Extend/com.castsoftware.uc.ect/blob/master/ECT.zip) file and unpack it into a folder 
 ![](https://github.com/CAST-Extend/com.castsoftware.uc.ect/blob/master/img/unpackedZip.png)
 1. Update application.yaml file, located in the .\config folder. This configuration file is divided into four parts, AAD, LDAP, Enlighten and server.
@@ -36,9 +33,9 @@ The more applications in an Enlighten profile the longer it takes to launch.  Wh
 >* Server -
 > This section contains information needed to allow the application to run under a secured socket. 
 3. Add the required security certification 
-> a.	Obtain a digital cert and add it to the keystore file 
-> b.	Import the active directory cert to the keystore file
-> c.	Update the application.yaml file found in the config folder to conform to the installation environment
+>* a.	Obtain a digital cert and add it to the keystore file 
+>* b.	Import the active directory cert to the keystore file
+>* c.	Update the application.yaml file found in the config folder to conform to the installation environment
 
 # Enlighten Configuration Considerations  
 

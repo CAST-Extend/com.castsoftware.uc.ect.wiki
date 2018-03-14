@@ -33,10 +33,23 @@ The more applications in an Enlighten profile the longer it takes to launch.  Wh
 >* Server -
 > This section contains information needed to allow the application to run under a secured socket. 
 3. Add the required security certification 
->* a.	Obtain a digital cert and add it to the keystore file 
->* b.	Import the active directory cert to the keystore file
->* c.	Update the application.yaml file found in the config folder to conform to the installation environment
+>* Obtain a digital cert and add it to the keystore file 
+>* Import the active directory cert to the keystore file
+>* Update the application.yaml file found in the config folder to conform to the installation environment
+4. Create the service
+>* Open an administration command prompt 
+>* Navigate to the folder the package was unzipped to
+>* Run “ect install”
+5. Open the windows services 
+>* Find “Enlighten Configuration Tool”
+>* Verify that the Startup Type is “Automatic” 
+>* Start the service
 
 # Enlighten Configuration Considerations  
+For this tool to work properly the CAST_ALL_USERS_PATH property in the "CastGlobalSettings.ini" file, located in the CAST home folder needs to be updated.    
+
+> CAST_ALL_USERS_PATH=%ALLUSERSPROFILE%\Application Data\CAST\CAST\$CAST_MAJOR_VERSION$.$CAST_MINOR_VERSION$\%USERNAME%\
+
+
 
 

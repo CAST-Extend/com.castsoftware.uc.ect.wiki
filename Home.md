@@ -5,7 +5,7 @@ The Enlighten Configuration Tool (ECT) is used to improve the load time required
 This document is to be used by the CAST Specialist or onsite administrator for installation. The usage sections target audience is the enlighten user group.  
 
 ## Summary
-When the Enlighten connection profile contains a large number of applications it takes a long time to install.  The tool allows the user to select which applications they are interested in.  Using that selection it will create a custom connection profile, with the limited number of applications.  
+The more applications in an Enlighten profile the longer it takes to launch.  When Enlighten is installed as part of an enterprise CAST installation it can take as much as 20 minutes to launch.   To alleviate this problem the CAST team has created a web based tool, CAST Enlighten Application Configuration, to limit the number of application is a user’s profile.  By keeping the Enlighten profile to 10 applications, or less, the launch time can be reduced to less than a minute.  
 
 # Release History 
 | Version  | Author | Description |
@@ -21,7 +21,11 @@ When the Enlighten connection profile contains a large number of applications it
 * CAST AIP Release: 8.0.x or better
 
 # Installing ECT as a service
+
+
+
 1. Download the [ECT.zip](https://github.com/CAST-Extend/com.castsoftware.uc.ect/blob/master/ECT.zip) file and unpack it into a folder 
+![](https://github.com/CAST-Extend/com.castsoftware.uc.ect/blob/master/img/unpackedZip.png)
 1. Update application.yaml file, located in the .\config folder. This configuration file is divided into four parts, AAD, LDAP, Enlighten and server.
 >* AAD -
 > This section contains login information for the CAST Analytics Dashboard, which is used to retrieve the application list.
@@ -31,6 +35,10 @@ When the Enlighten connection profile contains a large number of applications it
 > This section contains information on the CAST Database connection as well as the location of the Enlighten executable. This information is required to allow for proper connection profile configuration   
 >* Server -
 > This section contains information needed to allow the application to run under a secured socket. 
+1.	Add the required security certification 
+a.	Obtain a digital cert and add it to the keystore file 
+b.	Import the active directory cert to the keystore file
+c.	Update the application.yaml file found in the config folder to conform to the installation environment
 
 # Enlighten Configuration Considerations  
 

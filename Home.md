@@ -50,6 +50,10 @@ For this tool to work properly the CAST_ALL_USERS_PATH property in the "CastGlob
 
 > CAST_ALL_USERS_PATH=%ALLUSERSPROFILE%\Application Data\CAST\CAST\$CAST_MAJOR_VERSION$.$CAST_MINOR_VERSION$\%USERNAME%\
 
+#Usage
+The CAST Enlighten Application Configuration tool is web based tool that contains two pages, login and application selection.  The login page accepts the user’s windows credentials and is used to identify who is using the tool.  The application selection page lists all available applications, the user can then select one or more of them to be included in their profile.  The profile is then created using the “Create Profile” button.  Once the profile has been successfully written the user can log off using the “Sign Out” button. 
+
+![](https://github.com/CAST-Extend/com.castsoftware.uc.ect/blob/master/img/screen%20shot.png)
 
 
 
